@@ -9,6 +9,7 @@ Materials:
 ***
 Minerals:
 ***
+[Old trash](https://github.com/JonasmanTheBotty/mackmod/wiki/Old-trash)
 ***
 Animals:
 ***
