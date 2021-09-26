@@ -2,7 +2,9 @@
 
 This is a short mod for the twitch streamer Trashmack containing stuff about tea and trash.
 
-### Table of contents
+#### This is also a work in progress wiki (and mod) so everything isn't in the wiki.
+
+## Table of contents
 Materials:
 ***
 [trash](https://github.com/JonasmanTheBotty/mackmod/wiki/Trash)
